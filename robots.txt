@@ -1,0 +1,4 @@
+# Account-root robots for doc-rode.github.io
+# Blocks well-behaved crawlers from the private review preview.
+User-agent: *
+Disallow: /vintage-preview/
